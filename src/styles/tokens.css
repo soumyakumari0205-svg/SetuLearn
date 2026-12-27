@@ -1,0 +1,214 @@
+/* SwaraSetu Design Tokens & Calm Accessible Themes */
+
+:root {
+  /* Dynamic My Look variables (updated live per active child) */
+  --text-scale: 1;
+  --letter-spacing: 0.01em;
+  --word-spacing: 0.02em;
+  --line-height: 1.55;
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --item-scale: 1;
+  --motion-duration: 220ms;
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Radii & Spacing */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --space-1: 6px;
+  --space-2: 12px;
+  --space-3: 18px;
+  --space-4: 24px;
+  --space-5: 36px;
+  --tap-min: calc(52px * var(--item-scale));
+
+  /* Default theme: Warm Paper */
+  --bg: #FAF6F0;
+  --bg-subtle: #F2ECE2;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFDF9;
+  --ink: #1F2D2E;
+  --ink-muted: #4C5F60;
+  --border: #D9CFC1;
+  --border-strong: #B6A896;
+
+  --primary: #226664;
+  --primary-hover: #1B5250;
+  --primary-ink: #FFFFFF;
+  --primary-soft: #E0F0EE;
+
+  --calm-bg: #DFEFE7;
+  --calm-ink: #1D4A3A;
+  --calm-border: #9CC7B4;
+
+  --accent: #EBA93D;
+  --accent-soft: #FDF2DA;
+  --accent-ink: #4A3206;
+
+  --focus-ring: #D97706;
+  --scan-ring: #D97706;
+  --shadow-sm: 0 2px 6px rgba(31, 45, 46, 0.06);
+  --shadow-md: 0 8px 24px rgba(31, 45, 46, 0.09);
+  --shadow-lg: 0 18px 42px rgba(31, 45, 46, 0.14);
+}
+
+/* Soft Sky */
+[data-theme='soft-sky'] {
+  --bg: #EEF4F9;
+  --bg-subtle: #E1ECF5;
+  --surface: #FFFFFF;
+  --surface-raised: #F9FCFF;
+  --ink: #172A3E;
+  --ink-muted: #415870;
+  --border: #C4D6E6;
+  --border-strong: #92B0C9;
+
+  --primary: #1D5A88;
+  --primary-hover: #16476C;
+  --primary-ink: #FFFFFF;
+  --primary-soft: #DCEBF7;
+
+  --calm-bg: #DFEFEA;
+  --calm-ink: #1A483A;
+  --calm-border: #95C4B6;
+
+  --accent: #E6A64C;
+  --accent-soft: #FBF1DF;
+  --accent-ink: #472E08;
+
+  --focus-ring: #C05621;
+  --scan-ring: #C05621;
+}
+
+/* Mint Calm */
+[data-theme='mint-calm'] {
+  --bg: #EFF6F2;
+  --bg-subtle: #E2EEE7;
+  --surface: #FFFFFF;
+  --surface-raised: #F8FCF9;
+  --ink: #1C2E27;
+  --ink-muted: #435D52;
+  --border: #C5D9CE;
+  --border-strong: #95B8A5;
+
+  --primary: #21614A;
+  --primary-hover: #194D3B;
+  --primary-ink: #FFFFFF;
+  --primary-soft: #D9EDE3;
+
+  --calm-bg: #E3EEF2;
+  --calm-ink: #1E4452;
+  --calm-border: #9EC0CC;
+
+  --accent: #E0B243;
+  --accent-soft: #FBF3D9;
+  --accent-ink: #453307;
+
+  --focus-ring: #B45309;
+  --scan-ring: #B45309;
+}
+
+/* High Contrast Light */
+[data-theme='high-contrast-light'] {
+  --bg: #FFFFFF;
+  --bg-subtle: #F2F2F2;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+  --ink: #000000;
+  --ink-muted: #1A1A1A;
+  --border: #000000;
+  --border-strong: #000000;
+
+  --primary: #003A8C;
+  --primary-hover: #002766;
+  --primary-ink: #FFFFFF;
+  --primary-soft: #E6F0FF;
+
+  --calm-bg: #E6F4EA;
+  --calm-ink: #0B3D20;
+  --calm-border: #0B3D20;
+
+  --accent: #FFE066;
+  --accent-soft: #FFF5B8;
+  --accent-ink: #000000;
+
+  --focus-ring: #D9480F;
+  --scan-ring: #D9480F;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: 0 0 0 3px #000000;
+}
+
+/* High Contrast Dark */
+[data-theme='high-contrast-dark'] {
+  --bg: #0D1217;
+  --bg-subtle: #161E26;
+  --surface: #1A232D;
+  --surface-raised: #222D3A;
+  --ink: #FFFDF5;
+  --ink-muted: #DDE4EC;
+  --border: #8FA3B8;
+  --border-strong: #FFFDF5;
+
+  --primary: #FFD166;
+  --primary-hover: #FFE08A;
+  --primary-ink: #111518;
+  --primary-soft: #2E3422;
+
+  --calm-bg: #16332B;
+  --calm-ink: #C8F2E2;
+  --calm-border: #7AD1B3;
+
+  --accent: #7CE0F9;
+  --accent-soft: #17343E;
+  --accent-ink: #E8FAFF;
+
+  --focus-ring: #FF9F1C;
+  --scan-ring: #FF9F1C;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: 0 0 0 3px #FFD166;
+}
+
+/* Font Choices */
+[data-font='system'] {
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+[data-font='lexend'] {
+  --font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+}
+
+[data-font='opendyslexic'] {
+  --font-family: 'OpenDyslexic', system-ui, -apple-system, sans-serif;
+}
+
+/* Motion Modes */
+[data-motion='full'] {
+  --motion-duration: 240ms;
+}
+
+[data-motion='reduced'] {
+  --motion-duration: 80ms;
+}
+
+[data-motion='minimal'] {
+  --motion-duration: 0ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration: 0ms;
+  }
+}
+
+/* Focus mode hides secondary decorative clutter */
+[data-focus-mode='true'] .focus-hide {
+  display: none !important;
+}
+
+[data-focus-mode='true'] .focus-dim {
+  opacity: 0.45;
+  box-shadow: none;
+}

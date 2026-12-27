@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="SwaraSetu bridge icon">
+  <rect width="256" height="256" rx="56" fill="#2F6F6D"/>
+  <circle cx="128" cy="92" r="28" fill="#F6C453"/>
+  <path d="M40 164 C76 112, 180 112, 216 164" fill="none" stroke="#FAF6F0" stroke-width="20" stroke-linecap="round"/>
+  <path d="M48 184 H208" fill="none" stroke="#A7D7C5" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="88" cy="184" r="10" fill="#FAF6F0"/>
+  <circle cx="128" cy="184" r="10" fill="#FAF6F0"/>
+  <circle cx="168" cy="184" r="10" fill="#FAF6F0"/>
+</svg>
